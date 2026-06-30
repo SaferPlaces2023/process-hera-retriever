@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "process-hera-retriever"
-version = "1.0.1"
+version = "1.0.2"
 description = "PyGeoAPI process to retrieve Hera radar rainfall data from the Hypermeteo API"
 readme = ""
 authors = [
